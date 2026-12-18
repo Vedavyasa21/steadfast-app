@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Steadfast</string>
+    <string name="guard_description">Steadfast uses this to close blocked apps, and to stop its own settings from being changed. It reads screen text only to spot those screens. Nothing is stored or sent anywhere.</string>
+    <string name="admin_description">Stops Steadfast from being uninstalled, so adult-content protection stays on.</string>
+</resources>
