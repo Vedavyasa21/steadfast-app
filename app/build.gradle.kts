@@ -21,6 +21,9 @@ android {
             // shortcut: signed with this computer's debug key so updates install over the existing app;
             // switch to a dedicated release keystore if the project gets other maintainers.
             signingConfig = signingConfigs.getByName("debug")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
         }
     }
     buildFeatures { compose = true; buildConfig = true }
